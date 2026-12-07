@@ -1420,6 +1420,16 @@ a {
     transform: translateY(-1px);
 }
 
+.footer-leaf-img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    display: inline-block;
+    vertical-align: -2px;
+    margin-right: 0.35rem;
+    mix-blend-mode: multiply;
+}
+
 .intro-callout {
     max-width: 820px;
     margin: 0 auto;
