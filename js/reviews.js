@@ -15,6 +15,7 @@
 document.addEventListener('DOMContentLoaded', () => {
     initMidwifeSlider();
     initReviewsPageFilters();
+    initReviewHashScroll();
 });
 
 function initMidwifeSlider() {
@@ -247,7 +248,9 @@ function initReviewsPageFilters() {
             applyFilter('all', 'All');
         });
     }
+}
 
+function initReviewHashScroll() {
     // Smooth scroll & subtle highlight when arriving via anchor (e.g., reviews.html#review-bry)
     function handleReviewHash() {
         const hash = window.location.hash;
@@ -255,9 +258,8 @@ function initReviewsPageFilters() {
         const target = document.getElementById(hash.slice(1));
         if (!target || !target.classList.contains('editorial-review-card')) return;
 
-        // Ensure card is visible by switching to All if currently hidden
         if (target.classList.contains('is-hidden')) {
-            applyFilter('all', 'All');
+            target.classList.remove('is-hidden');
         }
 
         setTimeout(() => {

@@ -35,7 +35,7 @@
     <nav class="navbar scrolled navbar-subpage" id="navbar" style="position: sticky; top: 0; background: #fff;">
         <div class="nav-container">
             <a href="index.html" class="logo">
-                <span class="leaf-icon">❧</span> Smooth Birth <span>Apothecary</span>
+                <img src="images/favicon.png" alt="" class="logo-leaf-img" width="22" height="22" aria-hidden="true"> Smooth Birth <span>Apothecary</span>
             </a>
             <ul class="nav-links">
                 <li><a href="index.html#home">Main</a></li>
@@ -73,29 +73,6 @@
     <main class="reviews-main">
         <div class="reviews-container">
 
-            <!-- Phase Filter Pills -->
-            <div class="reviews-filter-bar" id="reviews-filter-bar" role="group" aria-label="Filter practitioner reviews by perinatal phase">
-                <button type="button" class="review-filter-pill active" data-phase="all" data-label="All" aria-pressed="true">
-                    All
-                </button>
-                <button type="button" class="review-filter-pill" data-phase="pregnancy" data-label="Pregnancy Support" aria-pressed="false">
-                    <span class="phase-dot" style="background-color: #1CABB0;" aria-hidden="true"></span>
-                    Pregnancy Support
-                </button>
-                <button type="button" class="review-filter-pill" data-phase="birth-prep" data-label="Birth Prep" aria-pressed="false">
-                    <span class="phase-dot" style="background-color: #CFB79B;" aria-hidden="true"></span>
-                    Birth Prep
-                </button>
-                <button type="button" class="review-filter-pill" data-phase="labor-support" data-label="Labor Support" aria-pressed="false">
-                    <span class="phase-dot" style="background-color: #9A719D;" aria-hidden="true"></span>
-                    Labor Support
-                </button>
-                <button type="button" class="review-filter-pill" data-phase="postpartum" data-label="Postpartum" aria-pressed="false">
-                    <span class="phase-dot" style="background-color: #E9A34D;" aria-hidden="true"></span>
-                    Postpartum
-                </button>
-            </div>
-
             <!-- Reviews Feed -->
             <div id="reviews-list">
 
@@ -123,7 +100,10 @@
                         </p>
                     </div>
 
-                    <p class="editorial-review-attribution">&mdash; Bry Kring, CNM, FNP-C</p>
+                    <p class="editorial-review-attribution">
+                        &mdash; Bry Kring, CNM, FNP-C<br>
+                        <span class="editorial-review-location">Boulder, CO</span>
+                    </p>
 
                     <div class="editorial-review-tags" aria-label="Tinctures mentioned in this review">
                         <span class="editorial-tags-label">Tinctures mentioned:</span>
@@ -132,16 +112,6 @@
                     </div>
                 </article>
 
-            </div>
-
-            <!-- Empty Filter State -->
-            <div class="reviews-empty-state" id="reviews-empty-state" hidden>
-                <p>
-                    Practitioner stories for <strong id="reviews-empty-phase-name">this phase</strong> are being added soon.
-                </p>
-                <button type="button" class="reviews-reset-btn" id="reviews-reset-btn">
-                    Show all practitioner reviews
-                </button>
             </div>
 
         </div>
