@@ -1409,25 +1409,21 @@ a {
     margin-bottom: 0.5rem;
 }
 
-.logo-leaf-img {
-    width: 22px;
-    height: 22px;
-    object-fit: contain;
+.logo-leaf-svg {
+    width: 20px;
+    height: 20px;
     display: inline-block;
     align-self: center;
     flex-shrink: 0;
-    mix-blend-mode: multiply;
     transform: translateY(-1px);
 }
 
-.footer-leaf-img {
-    width: 18px;
-    height: 18px;
-    object-fit: contain;
+.footer-leaf-svg {
+    width: 17px;
+    height: 17px;
     display: inline-block;
     vertical-align: -2px;
     margin-right: 0.35rem;
-    mix-blend-mode: multiply;
 }
 
 .intro-callout {
